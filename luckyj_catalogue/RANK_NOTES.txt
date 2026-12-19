@@ -1,0 +1,23 @@
+LuckyJ rank-labelled catalogue
+
+The original luckyj_games.csv and luckyj_games.json were left unchanged.
+Open luckyj_games_with_ranks.csv in Excel. It uses UTF-8 with a BOM.
+
+Added columns:
+- rank_before_game: rank entering the game, not the rank after its result.
+- game_number_at_rank: count of catalogue games played at that rank.
+- rank_game_label: for example, "7 dan — game 1".
+
+All 1321 entries retain their original numbers, links, dates and statuses.
+The 65 games without replay links still count towards rank game numbers.
+For this dataset ranks only increase, so the count is also the consecutive
+number within each rank. Early games are labelled New player or N kyu.
+
+Source: saved Nodocchi data and the site's rank reconstruction logic/points
+configuration. A second implementation matched all 1321 rank/point results.
+Ranks were also checked against metadata in 10 existing MJLOG replay files.
+Game 337 = 7 dan — game 1; game 481 = 8 dan — game 1.
+Nodocchi reconstructs ranks; not every row was verified against its replay.
+
+rank_boundaries.csv lists the first game entering each rank.
+No trainer, converter, parser or original catalogue files were changed.

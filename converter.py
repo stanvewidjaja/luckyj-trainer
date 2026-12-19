@@ -1,6 +1,11 @@
 import json
 import sys
 
+from tenhou_log_utils.io import load_mjlog
+from tenhou_log_utils.parser import parse_mjlog
+
+from pathlib import Path
+
 HTML_PREFIX = """<!DOCTYPE html>
 <html><head>
   <meta charset="utf-8">
@@ -115,13 +120,12 @@ HTML_SUFFIX = """`.trim().split('\\n').map(s => JSON.parse(s))
 </body></html>
 """
 
-if len(sys.argv) >= 2:
-    num = sys.argv[1]
-else:
-    num = "2"
+if len(sys.argv) != 2:
+    sys.exit("Usage: python3 converter.py INPUT.mjlog")
 
-input_filename = f"parse_log{num}_output.txt"
-output_filename = f"mjai.log{num}.html"
+input_filename = sys.argv[1]
+input_name = Path(input_filename).stem
+output_filename = f"mjai-output.{input_name}.html"
 
 def tenhou_to_mjai(tile):
     tile = int(tile)
@@ -158,8 +162,10 @@ def tenhou_to_mjai(tile):
     return honors[t - 27]
 
 
-with open(input_filename, encoding="utf-8") as f:
-    game = json.load(f)
+#with open(input_filename, encoding="utf-8") as f:
+#    game = json.load(f)
+
+game = parse_mjlog(load_mjlog(input_filename))
 
 events = []
 
