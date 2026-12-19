@@ -1,0 +1,186 @@
+/* These sizes should be even numbers to get good rendering when they are rotated. */
+/* Original size: 33x59 */
+/* Original size: 44x49 */
+
+body {
+  transform: scale(2.3);
+  transform-origin: left;
+  overflow-x: hidden;
+}
+
+.repeated {
+  display: none; }
+
+.pai {
+  width: 22px;
+  height: 40px; }
+
+.laid-pai {
+  width: 30px;
+  height: 32px; }
+
+.board {
+  background-color: grey;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 550px;
+  height: 550px; }
+
+.player {
+  /* border: 1px black solid; */
+  width: 550px;
+  position: absolute; }
+
+.player-0 {
+  left: 0px;
+  top: 350px;
+  -webkit-transform: rotate(0deg);
+  transform: rotate(0deg); }
+
+.player-1 {
+  left: 175px;
+  top: 175px;
+  -webkit-transform: rotate(270deg);
+  transform: rotate(270deg); }
+
+.player-2 {
+  left: 0px;
+  top: 0px;
+  -webkit-transform: rotate(180deg);
+  transform: rotate(180deg); }
+
+.player-3 {
+  left: -175px;
+  top: 175px;
+  -webkit-transform: rotate(90deg);
+  transform: rotate(90deg); }
+
+.wanpais-container {
+  position: absolute;
+  left: 209px;
+  top: 255px; }
+
+.ho {
+  margin-left: 209px;
+  margin-bottom: 40px; }
+
+.furo-container {
+  float: right; }
+
+.tehai-container {
+  margin-left: 121px;
+  float: left; }
+
+.tsumo-pai {
+  margin-left: 5.5px; }
+
+.player-footer {
+  clear: both; }
+
+.pai-row {
+  height: 40px; }
+
+.controller-container {
+  position: absolute;
+  left: 550px;
+  top: 0px;
+  padding: 8px; }
+
+.log-label {
+  font-family: monospace;
+  white-space: pre; }
+
+/*# sourceMappingURL=style.css.map */
+
+/* Additions for LuckyJ Trainer. */
+
+.turn-light {
+    position: absolute;
+    background: transparent;
+}
+
+#light0,
+#light2 {
+    width: 50px;
+    height: 8px;
+}
+
+#light1,
+#light3 {
+    width: 8px;
+    height: 50px;
+}
+
+#light0 {
+    left: calc(50% - 25px);
+    bottom: 200px;
+}
+
+#light1 {
+    top: calc(50% - 25px);
+    right: 200px;
+}
+
+#light2 {
+    left: calc(50% - 25px);
+    top: 200px;
+}
+
+#light3 {
+    top: calc(50% - 25px);
+    left: 200px;
+}
+
+.active-light {
+    animation: breathe 1.2s ease-in-out infinite;
+}
+
+@keyframes breathe {
+    0%, 100% {
+        background: #887700;
+        box-shadow:
+            0 0 2px #887700;
+    }
+
+    50% {
+        background: #e6d000;
+        box-shadow:
+            0 0 4px #e6d000,
+            0 0 8px #e6d000;
+    }
+}
+
+.tenpai-discard {
+    border: 2px solid green;
+    background-color: #f4fff4;
+}
+
+.tenpai-discard:hover {
+    background: #6fd66f;
+}
+
+.win-button {
+    background: #ffb3b3;
+}
+
+.win-button:hover {
+    background: #ff8a8a;
+}
+
+.separator {
+    border: none;
+    border-top: 1px solid #c8c8c8;
+    margin: 0.5em 0;
+}
+
+.workspace-button {
+    background: #f5f5f5;
+    border: 1px solid #bdbdbd;
+    padding: 3px 10px;
+    border-radius: 3px;
+}
+
+.workspace-button:hover {
+    background: #ececec;
+}

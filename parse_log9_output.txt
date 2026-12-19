@@ -1,0 +1,9246 @@
+{
+  "meta": {
+    "SHUFFLE": {
+      "seed": "mt19937ar-sha512-n288-base64,qPJ3PrYbH+B1nbT9pt4HayvsrQWtgiEqaS87m8p6Xrv7meUS79ou/32UwMa3IL7nYvv/MRWoxfPrQR5JKx006GE99hEi9mxAjkXUUByZjP3EcbAZ7EzcPjhPyxAiFt7sHloE96Oq2GMrjLQwOchwUDlMzr+nujXht14cHt6KEcyAExCFllsjd8JniQ/qVwYO+BGy90zv1NN0e8SxNa+1eynbjQKPLU0AMu5q4sGP6ylgywUQALQWR1RcXyYWF7v89ZjfmgIAAgzoMLgiOlIs3l1+LySiAkhaTGlEOAnsyt2eKrA+C603rKEbZoIXV1M1dAe8UOE3oFxKZSNP91lVGVo9bVOcIFJasWIACue7O3vuKuHUPoMaWIMPaUx0rS2gNyGwbI1/AR415gVRBaBZFTX2wxhtYXUWDKBRhlvrSh0L5mQdpuxl7ubHZCvbQPxq7JqbLSOC6aXrUG1dktd8Ti8sKYcwUKNajmizarWBMV/nELQvqFA4RL+wFGEwb+XFooJwcCyYgtvNYqP6YESDMzD7IpDkNVmDgXC84PCD1vWGzlNLtwSLNzI5/fqzL1m8aF2VOazocosnoZ3p27U4/aP0UuWwL8aqiuKLmjT22MWYEbyoPvz/YJY/GueMIcrJaDQW39mY6oUXv4CNy7ZTmg2pdFWJ9wo01cP3QKs8OemDuFfc4CIoKWFyGojfL5tJ+SsFJ60oOD++uVVjj+lFifakLZpEevnsswDy5Juf9SBeJNihFsifVNSm+3UvKR4tP9HO6BcFbOAIADWmQDARTt/A0hJJ8Ju1gokIQOp9D56R/O4hPpqhJ6OCbXFKNKundK6UTtI1OZcCyzRy33oLAOhRwk8ZZeclPcNovvrYP7OBi79a0D1/N6PgszowM+Ed/65xyIzHW1hH5DC8L1bTKmDCRynw82vpiBcXrqV/zbMdq3RTovlfxYh/tR29Oc+YbZKLv3F183iyI2ilKnqtUyQYOO4tRXVl0Vg1i8eKkfCtr8t397bbqGnA4a1W0GP0eTCdfWTbYEW1Yi5Hn/sxRQZGGZzy+2vAKNP4bJMcMmF7jjPMmC8aV3I/ihRf7R7HncMdXKwvIhj5U82dXqtzLHgZkm9kK1jyP/2ppLY1EVoxmg76sxrycxkRe/rMmLs7NX3H3KpAkv3csssPVWFnv58mnMhYXPCLryt8335eVGlh+KyJEXzNOW05rC9p1svZQ2wrY380eAg8rCXL4X0rlsibUhcXk5YuuBWRsJ/4tZqPOPDVpl3r67rQnyZCIwk75LEVFml42HIhRrZhMajgYKC81zIxwhLS/QGb0fXXHfUzai0AIuZB6ZJQ7ryNpM84sfaa/6QpI/KMfteQxA6/TZVQz2W7hjTpDH+g0temgthmM6zNb/fcZYXY9MPPj3XfLC0RNJSlVLJBtwhTiszwfxuODD3ycA6sCV00Xl+aEs/1zUt+L9aVzM7M8MHDr9ikrIjkigZaWMoo58jYve5A40Z1/RMv5G4UARQsso3gfwAGMokGlEul1Md1qD/6D96wIhlNYGthgblwsLgjosQMHb6nI5iAmXHTJdb8ipiZNZ4GgBDR1vHZ1EQKIi+wL0Tj5WViqYe7a6oaw0dyplBVjV3eAqQB7Js2fOuYHLOFYjLMf2SOc/VP6V1i9rhE7DzOeHZbss9b3T3A8tVAdMv6mDP+gmve2JCqmlayLpP65lFLpRG7xuCTrMcHvaDvNbqQiR2vpDP6piSJBCAHRmqy+PJKSHqH49lm8egbJY9yek+O5ETTLNl+j9lF27WmMO/AK93eH91YwgwcPV5dgYGvCk2mAv/VkJ2+pw5I4fRlmkkgRNfI/bp6WkuJkawK1XjNNRd/We5wdWPtC/FgUOOxk4z2rz/S+y/X5brB+mK7AsCo/HfXETZJOpzFzuRRuwanBdcHJdLZ1YTZlp9sjfzCt378TknB4BnMAEn8AKllAF/mF+dpO/vtWKIkt9cUGQAzmRK6lhgqY3e0avIhXlCPNzqdgaZAC1ILx5PeHxEcrYAuXPDUyXFwOp1JK4z4g24JRi8Ub7sdNF9XjC67DWBbYBRVQlxbm2UH5KOvhKbpJqGws+VDNqqs1ip6PlRUJAX+Nl7jS3LqFXjkri1UXKvrKESX2GkqAKCMRvfEFxvmCPsHWRSMUbMQ/2hHRA8ZWOdjUCsq0JgWSGl8UibOTkmjU/ZzLuoZFbI6AfbBHIoCWDxEDVIAOLW1Zr5HDOvngpqwKOCT6J6asSAKUKvRm8Bn+77eR4+miTOlEI4vptipNn3TFzshbYCjOG02tON+wvsSX8ZnJi0p3i7CwlKeKZ3Z3H3PWnCczhAp29utM1XrRt5jHHFOuxD70owRqaBAOHX1sNkPn/cfKFvcE2xk5wzmjV6y7Md8iFVVhv8NamL7Vr2PvQVF5Be8I9V4cLwJzjy8RYNwUWvm+e8gYYehOMg5U3wnk6AXxZK7i6OrUZ+eZdAQU0ybPhuOrmpifmBAPQIyE9KrjcNN8wxIzFa2yhKCqHDus4B4kja4ADrZzZfS1OfUOEz30JjDdSOCCGathdCw0XSiZar726mf/TizMP8KmyvzKNWxpMrz89nWxxRY1EbPubbADRG28dRSSAbsIcnvy3XabH78t9hJgrUasYF2FVxSfPmETvl9fPTyp7Ya9cII3pr3qDfo1YEx+q1vczvRj3HVsr1B74NTr3ZbBiWZjhoe5wCbU/6nf/otR67eaXhwh6bKCk3qKiabA6VPm5OxNtvClHQpTEJTRZooQMMpnuY0tAoq0cuq/gHPDpAvbOrkjGOOgDxRG8Ao30NMhg2ZG918zA64QBN8gm/WzlomeacrTukEsfyLYBjslMpZKBV3iF/sLb7VDeLYyRy/kESQepdYMSeaSwwaNPeyGq8h9B7JwSXgeTfggMLhdKlFOg9Uv0JX84g58wpBm51OhxbGGKjx2pb9Ig6QiQxsn31i4xpiC6geJIxJhRuJxVQBKsIAoCtW8OlldXnaqQYkk+ZGt5E2TuLwm7IqRfp+Y+0gTl0xg1objw8I0L06u1LUO8HvvqOMtbla3R8qNT70TWobiGC0EBWcMcY2M0ChTWmrP14d5IGp4Ve66k5gbhGixtjjpp0rIwinFqduEFh58oVVTePyi9rCjjvlL3VLTDWK80b0n6d5oUkCNogsLhz713NOJWxJR4qM4nnpMddgoKlC0Dou5BES1JcKBdStaOKOPjQxPGk4Nu0s8K3obdd+8WaE5CjtdAU6HAashtXmyHfpD8ZzE+sLV9Fw9zW8SjAFhxB7bVn94cPVrirwMtsYzZWWPjLx2XicejcwEKe1yXwH",
+      "ref": ""
+    },
+    "GO": {
+      "table": "tokujou",
+      "config": {
+        "red": true,
+        "kui": true,
+        "ton-nan": true,
+        "sanma": false,
+        "soku": false
+      },
+      "lobby": 0
+    },
+    "UN": [
+      {
+        "name": "\u84b2\u90e1\u306e\u307f\u3064\u3055\u3093",
+        "dan": 13,
+        "rate": 1825.07,
+        "sex": "M"
+      },
+      {
+        "name": "rinhana",
+        "dan": 14,
+        "rate": 1966.54,
+        "sex": "M"
+      },
+      {
+        "name": "\u24ddLuckyJ",
+        "dan": 16,
+        "rate": 2164.82,
+        "sex": "M"
+      },
+      {
+        "name": "\u30ab\u30cb\u4e09",
+        "dan": 15,
+        "rate": 2001.73,
+        "sex": "M"
+      }
+    ],
+    "TAIKYOKU": {
+      "oya": "0"
+    }
+  },
+  "rounds": [
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "0",
+          "scores": [
+            25000,
+            25000,
+            25000,
+            25000
+          ],
+          "hands": [
+            [
+              103,
+              60,
+              97,
+              2,
+              98,
+              126,
+              73,
+              115,
+              128,
+              63,
+              34,
+              131,
+              123
+            ],
+            [
+              113,
+              16,
+              9,
+              11,
+              127,
+              119,
+              6,
+              38,
+              33,
+              21,
+              134,
+              45,
+              0
+            ],
+            [
+              71,
+              17,
+              121,
+              22,
+              44,
+              46,
+              62,
+              106,
+              116,
+              114,
+              29,
+              104,
+              80
+            ],
+            [
+              88,
+              81,
+              30,
+              112,
+              49,
+              64,
+              65,
+              74,
+              8,
+              95,
+              90,
+              35,
+              26
+            ]
+          ],
+          "round": 0,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            2,
+            5
+          ],
+          "dora": 27
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 53
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 91
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 8
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 86
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 83
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 134
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 96
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 30
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 0,
+          "callee": 3,
+          "call_type": "Pon",
+          "mentsu": [
+            129,
+            128,
+            131
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 59
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 83
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 80
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 23
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 2,
+          "callee": 3,
+          "call_type": "Pon",
+          "mentsu": [
+            77,
+            79,
+            76
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 23
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 3,
+          "hand": [
+            26,
+            28,
+            35,
+            64,
+            65,
+            81,
+            84,
+            86,
+            88,
+            90,
+            91,
+            93,
+            95,
+            96
+          ],
+          "machi": [
+            93
+          ],
+          "dora": [
+            27
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              0,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              54,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 20,
+            "point": 5200,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            25000,
+            25000,
+            25000,
+            25000
+          ],
+          "gains": [
+            -2600,
+            -1300,
+            -1300,
+            5200
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "1",
+          "scores": [
+            22400,
+            23700,
+            23700,
+            30200
+          ],
+          "hands": [
+            [
+              21,
+              104,
+              41,
+              115,
+              45,
+              46,
+              52,
+              65,
+              7,
+              10,
+              118,
+              5,
+              86
+            ],
+            [
+              70,
+              131,
+              80,
+              27,
+              117,
+              107,
+              33,
+              83,
+              57,
+              74,
+              71,
+              11,
+              48
+            ],
+            [
+              101,
+              42,
+              9,
+              67,
+              12,
+              110,
+              69,
+              134,
+              54,
+              44,
+              19,
+              89,
+              85
+            ],
+            [
+              1,
+              103,
+              55,
+              81,
+              97,
+              36,
+              113,
+              16,
+              88,
+              100,
+              24,
+              98,
+              76
+            ]
+          ],
+          "round": 1,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            0,
+            0
+          ],
+          "dora": 14
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 134
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 87
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 56
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 2,
+          "call_type": "Pon",
+          "mentsu": [
+            70,
+            71,
+            69
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 83
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 57
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 96
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 96
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            97,
+            98,
+            96
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 2,
+          "call_type": "Chi",
+          "mentsu": [
+            51,
+            55,
+            58
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 30
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 81
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 2,
+          "hand": [
+            4,
+            6,
+            9,
+            12,
+            19,
+            44,
+            50,
+            54,
+            81,
+            82,
+            85,
+            87,
+            89,
+            90
+          ],
+          "machi": [
+            81
+          ],
+          "dora": [
+            14
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              7,
+              1
+            ],
+            [
+              9,
+              1
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              52,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 12000,
+            "limit": 2
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            22400,
+            23700,
+            23700,
+            30200
+          ],
+          "gains": [
+            0,
+            0,
+            12000,
+            -12000
+          ],
+          "loser": 3
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "2",
+          "scores": [
+            22400,
+            23700,
+            35700,
+            18200
+          ],
+          "hands": [
+            [
+              116,
+              32,
+              83,
+              22,
+              16,
+              134,
+              122,
+              59,
+              34,
+              135,
+              18,
+              84,
+              74
+            ],
+            [
+              78,
+              126,
+              132,
+              115,
+              127,
+              130,
+              10,
+              7,
+              29,
+              90,
+              46,
+              14,
+              20
+            ],
+            [
+              13,
+              28,
+              40,
+              96,
+              53,
+              1,
+              73,
+              92,
+              11,
+              107,
+              72,
+              95,
+              48
+            ],
+            [
+              65,
+              47,
+              86,
+              57,
+              103,
+              80,
+              93,
+              85,
+              106,
+              4,
+              101,
+              12,
+              75
+            ]
+          ],
+          "round": 2,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            1,
+            2
+          ],
+          "dora": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 21
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 23
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 125
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 81
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 21
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 57
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 18
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 8
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 91
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 125
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 2,
+          "call_type": "Pon",
+          "mentsu": [
+            126,
+            127,
+            125
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 63
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 0,
+          "callee": 1,
+          "call_type": "Pon",
+          "mentsu": [
+            134,
+            135,
+            132
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 54
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 54
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 88
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 88
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 0,
+          "hand": [
+            16,
+            22,
+            24,
+            32,
+            34,
+            55,
+            59,
+            62,
+            83,
+            84,
+            89
+          ],
+          "machi": [
+            89
+          ],
+          "dora": [
+            94
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              20,
+              1
+            ],
+            [
+              54,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 2000,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            22400,
+            23700,
+            35700,
+            18200
+          ],
+          "gains": [
+            2000,
+            -2000,
+            0,
+            0
+          ],
+          "loser": 1
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "3",
+          "scores": [
+            24400,
+            21700,
+            35700,
+            18200
+          ],
+          "hands": [
+            [
+              6,
+              82,
+              90,
+              102,
+              55,
+              25,
+              119,
+              110,
+              98,
+              125,
+              16,
+              70,
+              17
+            ],
+            [
+              59,
+              96,
+              10,
+              52,
+              122,
+              72,
+              93,
+              124,
+              8,
+              18,
+              9,
+              87,
+              74
+            ],
+            [
+              100,
+              26,
+              63,
+              78,
+              1,
+              130,
+              132,
+              68,
+              97,
+              33,
+              40,
+              92,
+              129
+            ],
+            [
+              99,
+              83,
+              24,
+              75,
+              109,
+              27,
+              101,
+              61,
+              38,
+              111,
+              135,
+              80,
+              127
+            ]
+          ],
+          "round": 3,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            1,
+            0
+          ],
+          "dora": 51
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 12
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 14
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 125
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 2,
+          "callee": 1,
+          "call_type": "Pon",
+          "mentsu": [
+            128,
+            129,
+            130
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 44
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            109,
+            111,
+            110
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 87
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 11
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            24,
+            27,
+            25
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 13
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 56
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 11
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 3,
+          "hand": [
+            61,
+            65,
+            70,
+            80,
+            83,
+            99,
+            101,
+            107
+          ],
+          "machi": [
+            70
+          ],
+          "dora": [
+            51
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              14,
+              1
+            ],
+            [
+              10,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 2900,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            24400,
+            21700,
+            35700,
+            18200
+          ],
+          "gains": [
+            -2900,
+            0,
+            0,
+            2900
+          ],
+          "loser": 0
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "3",
+          "scores": [
+            21500,
+            21700,
+            35700,
+            21100
+          ],
+          "hands": [
+            [
+              113,
+              58,
+              7,
+              28,
+              129,
+              54,
+              78,
+              108,
+              62,
+              16,
+              55,
+              20,
+              107
+            ],
+            [
+              63,
+              134,
+              24,
+              86,
+              37,
+              44,
+              1,
+              26,
+              73,
+              11,
+              128,
+              36,
+              115
+            ],
+            [
+              104,
+              117,
+              64,
+              33,
+              88,
+              90,
+              52,
+              99,
+              10,
+              45,
+              100,
+              101,
+              70
+            ],
+            [
+              3,
+              96,
+              83,
+              9,
+              77,
+              56,
+              111,
+              14,
+              125,
+              40,
+              65,
+              25,
+              89
+            ]
+          ],
+          "round": 3,
+          "combo": 1,
+          "reach": 0,
+          "dices": [
+            4,
+            3
+          ],
+          "dora": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 81
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 59
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 125
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 91
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 0,
+          "call_type": "Chi",
+          "mentsu": [
+            7,
+            1,
+            11
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 86
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 3,
+          "call_type": "Pon",
+          "mentsu": [
+            134,
+            135,
+            133
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 44
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 17
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 53
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 18
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 1,
+          "hand": [
+            24,
+            29,
+            35,
+            36,
+            37,
+            60,
+            61,
+            63
+          ],
+          "machi": [
+            35
+          ],
+          "dora": [
+            116
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              20,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 1000,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 1,
+            "reach": 0
+          },
+          "scores": [
+            21500,
+            21700,
+            35700,
+            21100
+          ],
+          "gains": [
+            0,
+            1300,
+            0,
+            -1300
+          ],
+          "loser": 3
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "0",
+          "scores": [
+            21500,
+            23000,
+            35700,
+            19800
+          ],
+          "hands": [
+            [
+              120,
+              5,
+              83,
+              7,
+              60,
+              68,
+              18,
+              130,
+              76,
+              101,
+              92,
+              47,
+              32
+            ],
+            [
+              45,
+              35,
+              106,
+              66,
+              36,
+              126,
+              109,
+              135,
+              119,
+              64,
+              59,
+              67,
+              108
+            ],
+            [
+              26,
+              79,
+              69,
+              74,
+              95,
+              23,
+              25,
+              96,
+              73,
+              29,
+              75,
+              90,
+              80
+            ],
+            [
+              20,
+              121,
+              118,
+              31,
+              34,
+              122,
+              52,
+              43,
+              42,
+              82,
+              46,
+              98,
+              112
+            ]
+          ],
+          "round": 4,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            4,
+            1
+          ],
+          "dora": 11
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 32
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 13
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 88
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 86
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            121,
+            122,
+            120
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 49
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 2,
+          "call_type": "Chi",
+          "mentsu": [
+            49,
+            46,
+            52
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 2,
+          "call_type": "Chi",
+          "mentsu": [
+            26,
+            20,
+            31
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 0,
+          "callee": 3,
+          "call_type": "Chi",
+          "mentsu": [
+            98,
+            92,
+            101
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 14
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 53
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 3,
+          "hand": [
+            42,
+            43,
+            47,
+            51,
+            53
+          ],
+          "machi": [
+            47
+          ],
+          "dora": [
+            11
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              13,
+              1
+            ],
+            [
+              54,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 2000,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            21500,
+            23000,
+            35700,
+            19800
+          ],
+          "gains": [
+            -2000,
+            0,
+            0,
+            2000
+          ],
+          "loser": 0
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "1",
+          "scores": [
+            19500,
+            23000,
+            35700,
+            21800
+          ],
+          "hands": [
+            [
+              114,
+              131,
+              58,
+              3,
+              99,
+              33,
+              19,
+              57,
+              11,
+              38,
+              117,
+              26,
+              93
+            ],
+            [
+              2,
+              39,
+              134,
+              105,
+              75,
+              16,
+              106,
+              34,
+              109,
+              30,
+              125,
+              112,
+              113
+            ],
+            [
+              6,
+              126,
+              90,
+              97,
+              82,
+              0,
+              81,
+              108,
+              120,
+              78,
+              29,
+              116,
+              25
+            ],
+            [
+              1,
+              98,
+              17,
+              71,
+              53,
+              32,
+              27,
+              91,
+              54,
+              122,
+              79,
+              46,
+              45
+            ]
+          ],
+          "round": 5,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            1,
+            0
+          ],
+          "dora": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "RYUUKYOKU",
+        "data": {
+          "hands": [
+            null,
+            [
+              2,
+              16,
+              30,
+              34,
+              39,
+              75,
+              105,
+              106,
+              109,
+              112,
+              113,
+              125,
+              133,
+              134
+            ],
+            null,
+            null
+          ],
+          "ba": {
+            "combo": 0,
+            "reach": 0
+          },
+          "scores": [
+            19500,
+            23000,
+            35700,
+            21800
+          ],
+          "gains": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "reason": "yao9"
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "1",
+          "scores": [
+            19500,
+            23000,
+            35700,
+            21800
+          ],
+          "hands": [
+            [
+              62,
+              80,
+              17,
+              39,
+              41,
+              28,
+              3,
+              63,
+              33,
+              0,
+              13,
+              10,
+              112
+            ],
+            [
+              91,
+              115,
+              119,
+              52,
+              79,
+              30,
+              46,
+              102,
+              5,
+              98,
+              70,
+              133,
+              24
+            ],
+            [
+              110,
+              118,
+              19,
+              34,
+              2,
+              129,
+              49,
+              108,
+              12,
+              7,
+              54,
+              27,
+              127
+            ],
+            [
+              87,
+              73,
+              134,
+              22,
+              130,
+              21,
+              77,
+              23,
+              82,
+              101,
+              53,
+              100,
+              114
+            ]
+          ],
+          "round": 5,
+          "combo": 1,
+          "reach": 0,
+          "dices": [
+            2,
+            2
+          ],
+          "dora": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 11
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 92
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 92
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 18
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 134
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 0,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 0,
+          "step": 2,
+          "scores": [
+            18500,
+            23000,
+            35700,
+            21800
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 81
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 86
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 44
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 14
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 113
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 30
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 3,
+          "hand": [
+            21,
+            22,
+            23,
+            45,
+            48,
+            53,
+            65,
+            66,
+            67,
+            77,
+            81,
+            87,
+            100,
+            101
+          ],
+          "machi": [
+            48
+          ],
+          "dora": [
+            117
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              8,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 40,
+            "point": 1300,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 1,
+            "reach": 1
+          },
+          "scores": [
+            18500,
+            23000,
+            35700,
+            21800
+          ],
+          "gains": [
+            -1600,
+            0,
+            0,
+            2600
+          ],
+          "loser": 0
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "2",
+          "scores": [
+            16900,
+            23000,
+            35700,
+            24400
+          ],
+          "hands": [
+            [
+              97,
+              124,
+              5,
+              120,
+              19,
+              16,
+              81,
+              133,
+              83,
+              48,
+              90,
+              79,
+              61
+            ],
+            [
+              56,
+              1,
+              9,
+              104,
+              78,
+              69,
+              23,
+              10,
+              70,
+              28,
+              58,
+              130,
+              109
+            ],
+            [
+              33,
+              47,
+              17,
+              86,
+              45,
+              40,
+              7,
+              75,
+              11,
+              62,
+              15,
+              99,
+              65
+            ],
+            [
+              135,
+              44,
+              94,
+              35,
+              6,
+              106,
+              118,
+              125,
+              113,
+              39,
+              60,
+              51,
+              134
+            ]
+          ],
+          "round": 6,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            5,
+            1
+          ],
+          "dora": 31
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 92
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 3,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            134,
+            135,
+            133
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 83
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 56
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 53
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 32
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 23
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 59
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 2,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 2,
+          "step": 2,
+          "scores": [
+            16900,
+            23000,
+            34700,
+            24400
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 3,
+          "call_type": "Pon",
+          "mentsu": [
+            131,
+            129,
+            130
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 91
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 91
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 80
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 1,
+          "callee": 0,
+          "call_type": "Chi",
+          "mentsu": [
+            4,
+            1,
+            9
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 2,
+          "hand": [
+            11,
+            15,
+            17,
+            40,
+            45,
+            50,
+            59,
+            62,
+            65,
+            84,
+            86,
+            95,
+            99,
+            100
+          ],
+          "machi": [
+            95
+          ],
+          "dora": [
+            31
+          ],
+          "ura_dora": [
+            21
+          ],
+          "yaku": [
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              7,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              53,
+              0
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 20,
+            "point": 7800,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 0,
+            "reach": 1
+          },
+          "scores": [
+            16900,
+            23000,
+            34700,
+            24400
+          ],
+          "gains": [
+            -2600,
+            -2600,
+            8800,
+            -2600
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "2",
+          "scores": [
+            14300,
+            20400,
+            43500,
+            21800
+          ],
+          "hands": [
+            [
+              35,
+              104,
+              77,
+              116,
+              125,
+              127,
+              70,
+              67,
+              133,
+              107,
+              81,
+              57,
+              12
+            ],
+            [
+              68,
+              93,
+              13,
+              49,
+              91,
+              83,
+              63,
+              78,
+              26,
+              64,
+              92,
+              40,
+              27
+            ],
+            [
+              115,
+              11,
+              69,
+              76,
+              87,
+              132,
+              88,
+              85,
+              43,
+              0,
+              42,
+              131,
+              65
+            ],
+            [
+              29,
+              90,
+              58,
+              112,
+              130,
+              30,
+              94,
+              22,
+              60,
+              18,
+              79,
+              47,
+              55
+            ]
+          ],
+          "round": 6,
+          "combo": 1,
+          "reach": 0,
+          "dices": [
+            0,
+            3
+          ],
+          "dora": 105
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 1
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 8
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 133
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 14
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 100
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 44
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 57
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 56
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 13
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 3,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 3,
+          "step": 2,
+          "scores": [
+            14300,
+            20400,
+            43500,
+            20800
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 16
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 16
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 0,
+          "callee": 3,
+          "call_type": "Chi",
+          "mentsu": [
+            16,
+            8,
+            12
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 3,
+          "hand": [
+            18,
+            22,
+            25,
+            29,
+            30,
+            31,
+            44,
+            47,
+            55,
+            58,
+            60,
+            84,
+            90,
+            94
+          ],
+          "machi": [
+            84
+          ],
+          "dora": [
+            105
+          ],
+          "ura_dora": [
+            82
+          ],
+          "yaku": [
+            [
+              1,
+              1
+            ],
+            [
+              8,
+              1
+            ],
+            [
+              53,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 40,
+            "point": 5200,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 1,
+            "reach": 1
+          },
+          "scores": [
+            14300,
+            20400,
+            43500,
+            20800
+          ],
+          "gains": [
+            -5500,
+            0,
+            0,
+            6500
+          ],
+          "loser": 0
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "3",
+          "scores": [
+            8800,
+            20400,
+            43500,
+            27300
+          ],
+          "hands": [
+            [
+              71,
+              40,
+              38,
+              112,
+              17,
+              13,
+              72,
+              89,
+              10,
+              37,
+              8,
+              109,
+              54
+            ],
+            [
+              33,
+              31,
+              84,
+              78,
+              130,
+              124,
+              7,
+              20,
+              2,
+              18,
+              119,
+              79,
+              23
+            ],
+            [
+              62,
+              110,
+              36,
+              118,
+              97,
+              21,
+              39,
+              76,
+              14,
+              122,
+              47,
+              82,
+              51
+            ],
+            [
+              88,
+              49,
+              1,
+              5,
+              127,
+              69,
+              11,
+              53,
+              81,
+              58,
+              68,
+              87,
+              67
+            ]
+          ],
+          "round": 7,
+          "combo": 0,
+          "reach": 0,
+          "dices": [
+            0,
+            4
+          ],
+          "dora": 59
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 96
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 72
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 44
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 43
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 45
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 78
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 32
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 32
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 3,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 3,
+          "step": 2,
+          "scores": [
+            8800,
+            20400,
+            43500,
+            26300
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 56
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 38
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 39
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 126
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 102
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 57
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 36
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 27
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 27
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 41
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 25
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 40
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 33
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 80
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 74
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 26
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 103
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 0,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 0,
+          "step": 2,
+          "scores": [
+            7800,
+            20400,
+            43500,
+            26300
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 63
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 63
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 73
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 116
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 85
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 85
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 101
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 42
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 134
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 134
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 64
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 48
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 83
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 131
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 28
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 12
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 30
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 129
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "RYUUKYOKU",
+        "data": {
+          "hands": [
+            [
+              8,
+              9,
+              10,
+              13,
+              17,
+              22,
+              50,
+              54,
+              56,
+              89,
+              90,
+              102,
+              103
+            ],
+            null,
+            null,
+            [
+              1,
+              5,
+              11,
+              49,
+              53,
+              58,
+              68,
+              69,
+              81,
+              87,
+              88,
+              94,
+              96
+            ]
+          ],
+          "ba": {
+            "combo": 0,
+            "reach": 2
+          },
+          "scores": [
+            7800,
+            20400,
+            43500,
+            26300
+          ],
+          "gains": [
+            1500,
+            -1500,
+            -1500,
+            1500
+          ]
+        }
+      }
+    ],
+    [
+      {
+        "tag": "INIT",
+        "data": {
+          "oya": "3",
+          "scores": [
+            9300,
+            18900,
+            42000,
+            27800
+          ],
+          "hands": [
+            [
+              14,
+              45,
+              59,
+              117,
+              6,
+              110,
+              17,
+              31,
+              57,
+              64,
+              23,
+              109,
+              49
+            ],
+            [
+              111,
+              32,
+              72,
+              36,
+              15,
+              74,
+              103,
+              44,
+              78,
+              80,
+              104,
+              96,
+              26
+            ],
+            [
+              27,
+              40,
+              37,
+              94,
+              60,
+              91,
+              88,
+              83,
+              28,
+              43,
+              53,
+              30,
+              51
+            ],
+            [
+              121,
+              79,
+              118,
+              100,
+              101,
+              20,
+              95,
+              99,
+              73,
+              3,
+              42,
+              92,
+              128
+            ]
+          ],
+          "round": 7,
+          "combo": 1,
+          "reach": 2,
+          "dices": [
+            2,
+            0
+          ],
+          "dora": 41
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 121
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 117
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 75
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 111
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 90
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 37
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 118
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 62
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 127
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 85
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 15
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 7
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 3
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 31
+        }
+      },
+      {
+        "tag": "CALL",
+        "data": {
+          "caller": 2,
+          "callee": 0,
+          "call_type": "Pon",
+          "mentsu": [
+            30,
+            31,
+            28
+          ]
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 60
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 18
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 10
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 55
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 2
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 32
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 82
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 27
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 67
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 22
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 6
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 24
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 19
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 50
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 94
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 58
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 122
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 106
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 1,
+          "step": 1
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 104
+        }
+      },
+      {
+        "tag": "REACH",
+        "data": {
+          "player": 1,
+          "step": 2,
+          "scores": [
+            9300,
+            17900,
+            42000,
+            27800
+          ]
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 81
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 51
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 89
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 18
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 110
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 98
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 63
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 63
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 71
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 99
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 109
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 105
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 124
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 65
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 128
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 108
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 11
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 11
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 119
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 54
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 115
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 132
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 4
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 107
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 87
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 114
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 93
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 112
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 97
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 84
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 95
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 66
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 9
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 5
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 16
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 16
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 12
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 92
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 52
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 23
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 70
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 123
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 102
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 12
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 68
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 135
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 29
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 34
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 0
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 120
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 76
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 46
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 20
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 130
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 77
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 35
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 2,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 2,
+          "tile": 61
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 3,
+          "tile": 125
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 3,
+          "tile": 79
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 0,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 0,
+          "tile": 69
+        }
+      },
+      {
+        "tag": "DRAW",
+        "data": {
+          "player": 1,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "DISCARD",
+        "data": {
+          "player": 1,
+          "tile": 47
+        }
+      },
+      {
+        "tag": "AGARI",
+        "data": {
+          "winner": 2,
+          "hand": [
+            40,
+            43,
+            47,
+            50,
+            53,
+            81,
+            82,
+            83,
+            88,
+            90,
+            91
+          ],
+          "machi": [
+            47
+          ],
+          "dora": [
+            41
+          ],
+          "ura_dora": [],
+          "yaku": [
+            [
+              8,
+              1
+            ],
+            [
+              52,
+              1
+            ],
+            [
+              54,
+              1
+            ]
+          ],
+          "yakuman": [],
+          "ten": {
+            "fu": 30,
+            "point": 3900,
+            "limit": 0
+          },
+          "ba": {
+            "combo": 1,
+            "reach": 3
+          },
+          "scores": [
+            9300,
+            17900,
+            42000,
+            27800
+          ],
+          "gains": [
+            0,
+            -4200,
+            7200,
+            0
+          ],
+          "loser": 1,
+          "result": {
+            "scores": [
+              9300,
+              13700,
+              49200,
+              27800
+            ],
+            "uma": [
+              -40.7,
+              -26.3,
+              59.2,
+              7.8
+            ]
+          }
+        }
+      }
+    ]
+  ]
+}
